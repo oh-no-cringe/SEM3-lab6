@@ -1,0 +1,23 @@
+{
+    "configurations": [
+        {
+            "name": "macOS",
+            "includePath": [
+                "${workspaceFolder}/src",
+                "/Library/PostgreSQL/19/include",
+                "/opt/homebrew/lib/QtWidgets.framework/Headers",
+                "/opt/homebrew/lib/QtGui.framework/Headers",
+                "/opt/homebrew/lib/QtCore.framework/Headers"
+            ],
+            "compilerPath": "/usr/bin/clang++",
+            "cppStandard": "c++17",
+            "macFrameworkPath": [
+                "/opt/homebrew/lib"
+            ],
+            "compileCommands": [
+                "${workspaceFolder}/build/qt/compile_commands.json"
+            ]
+        }
+    ],
+    "version": 4
+}
